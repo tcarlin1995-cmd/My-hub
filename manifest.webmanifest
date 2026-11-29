@@ -1,0 +1,13 @@
+{
+  "name": "My Hub",
+  "short_name": "My Hub",
+  "description": "Your personal and shared life, organised in one place.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f1",
+  "theme_color": "#172b25",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
